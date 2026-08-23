@@ -94,7 +94,7 @@ def fsc_extraction(model, agent: FatherAgent) -> tuple[FscFactored, TableBasedPo
 
 def main():
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    project_path = script_dir + "/models/models_pomdp_no_family/network-3-8-20"
+    project_path = script_dir + "/models/models_pomdp_no_family/mba_lecture"
     prism_path = os.path.join(project_path, "sketch.templ")
     properties_path = os.path.join(project_path, "sketch.props")
     args = init_args(prism_path=prism_path, properties_path=properties_path,

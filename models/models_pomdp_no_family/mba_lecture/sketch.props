@@ -1,0 +1,8 @@
+// Maximum probability of eventually reaching state 3
+Pmax=? [ F "target" ];
+
+// Minimum probability of eventually reaching state 3
+//Pmin=? [ F "target" ];
+
+// Maximum probability of reaching state 3 within 10 transitions
+//Pmax=? [ F<=10 "target" ];
